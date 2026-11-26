@@ -44,5 +44,6 @@
 |---|---|
 | Bundle v1 | 175,220 B, sha256 `49a4e242…a93f833`, 1 session / 26 turns / 96 lines, 0 usage rows (subagent run live) |
 | Check v1 | 12 passed / 2 failed / 5 skipped — FAIL thinking_priced (0 usage rows) + FAIL thinking_revised (fixed by v2 trial-log revision below) |
-| Bundle v2 | (to be filled after re-bundle from final HEAD) |
-| Check v2 | (to be filled after re-check) |
+| Bundle v2 | 180,986 B, sha256 `b630fcc82f3e909aa1f8f59feaf54a97dfb7df2e718b62f03982d665ea301578`, 1 session, 0 usage rows (subagent run live) |
+| Check v2 | **13 passed / 1 failed / 5 skipped** — only FAIL thinking_priced (0 usage rows, coordinator re-bundles with muse.db usage row); thinking_revised now PASS (trial-log.md from 3 messages); reproduces 96.8% (61/63 authored lines) |
+| Final HEAD for coordinator re-bundle | (commit below; trial-log v3 records these v2 numbers) |
